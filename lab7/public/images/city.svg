@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360"><rect width="600" height="360" fill="#87ceeb"/><rect y="280" width="600" height="80" fill="#6d8f5a"/>
+<g fill="#b5651d"><rect x="40" y="190" width="70" height="90"/><rect x="130" y="160" width="60" height="120"/><rect x="400" y="180" width="80" height="100"/><rect x="500" y="200" width="70" height="80"/></g>
+<g fill="#c0392b"><polygon points="30,190 75,150 120,190"/><polygon points="120,160 160,120 200,160"/><polygon points="390,180 440,140 490,180"/><polygon points="490,200 535,165 580,200"/></g>
+<rect x="250" y="110" width="100" height="170" fill="#d7ccc8"/><polygon points="240,110 300,40 360,110" fill="#455a64"/><rect x="285" y="200" width="30" height="80" fill="#5d4037"/>
+<text x="300" y="335" font-size="26" text-anchor="middle" fill="#fff" font-family="serif">Львів (замініть на власне фото)</text></svg>
