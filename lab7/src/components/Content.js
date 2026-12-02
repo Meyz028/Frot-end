@@ -72,7 +72,7 @@ class Content extends React.Component {
         </p>
 
         <Image
-          src="/images/city.svg"
+          src={process.env.PUBLIC_URL + "/images/city.svg"}
           alt="Львів"
           link="https://city-adm.lviv.ua/"
           width={this.state.imageWidth}
