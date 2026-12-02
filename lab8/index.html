@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Pet Care — ветеринарна клініка. Лабораторна робота №8, варіант 12">
+  <meta name="keywords" content="догляд за тваринами, ветеринар, собаки, коти, html5, css3, адаптивний дизайн">
+  <meta name="author" content="Шмігель Макар Олексійович">
+  <title>Шмігель Макар Олексійович, ІО-44, Лабораторна робота №8, варіант 12</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Nunito+Sans:wght@400;600;700&display=swap&subset=cyrillic" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Верхня смуга -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <ul class="social" aria-label="Соціальні мережі">
+        <li><a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.5-3.3h-3.2V8.6c0-.9.4-1.7 1.8-1.7h1.5V4.1S15.5 3.9 14.3 3.9c-2.6 0-4.2 1.5-4.2 4.3v2.5H7.4V14h2.7v8z"/></svg></a></li>
+        <li><a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M7.5 3h9A4.5 4.5 0 0 1 21 7.5v9a4.5 4.5 0 0 1-4.5 4.5h-9A4.5 4.5 0 0 1 3 16.5v-9A4.5 4.5 0 0 1 7.5 3zm0 1.8A2.7 2.7 0 0 0 4.8 7.5v9a2.7 2.7 0 0 0 2.7 2.7h9a2.7 2.7 0 0 0 2.7-2.7v-9a2.7 2.7 0 0 0-2.7-2.7zM12 7.8a4.2 4.2 0 1 1 0 8.4 4.2 4.2 0 0 1 0-8.4zm0 1.8a2.4 2.4 0 1 0 0 4.8 2.4 2.4 0 0 0 0-4.8zm4.6-3.1a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></svg></a></li>
+        <li><a href="#" aria-label="Twitter"><svg viewBox="0 0 24 24"><path d="M22 5.9c-.7.3-1.5.5-2.3.6.8-.5 1.4-1.3 1.7-2.2-.8.5-1.6.8-2.5 1a3.9 3.9 0 0 0-6.7 3.6A11 11 0 0 1 4.2 4.8a3.9 3.9 0 0 0 1.2 5.2c-.6 0-1.2-.2-1.8-.5 0 1.9 1.3 3.5 3.1 3.9-.6.2-1.2.2-1.8.1.5 1.6 2 2.7 3.6 2.7A7.9 7.9 0 0 1 3 17.8 11 11 0 0 0 8.9 19.5c7.2 0 11.2-6 11.2-11.2v-.5c.8-.5 1.4-1.2 1.9-1.9z"/></svg></a></li>
+        <li><a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.5 9h3.9v11H4.5zM6.5 3.5a2.2 2.2 0 1 1 0 4.4 2.2 2.2 0 0 1 0-4.4zM10.8 9h3.7v1.5c.5-.9 1.8-1.8 3.6-1.8 3.8 0 4.5 2.5 4.5 5.7V20h-3.9v-5c0-1.2 0-2.7-1.7-2.7s-1.9 1.3-1.9 2.6V20h-3.9z"/></svg></a></li>
+      </ul>
+      <ul class="contacts">
+        <li><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>вул. Зелена, 78/А, Київ</li>
+        <li><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1z"/></svg><a href="tel:+380443673674">+38 (044) 367 36 74</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Шапка -->
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="#home" aria-label="Pet Care">
+        <svg viewBox="0 0 40 40" class="logo__icon"><circle cx="20" cy="20" r="20" fill="#ff4d8d"/><path d="M12 15c0-3 5-3 5 0v3h-5zM28 15c0-3-5-3-5 0v3h5zM11 22c0-4 4-6 9-6s9 2 9 6-4 8-9 8-9-4-9-8z" fill="#fff"/><circle cx="16.5" cy="22" r="1.6" fill="#0c3a5b"/><circle cx="23.5" cy="22" r="1.6" fill="#0c3a5b"/><ellipse cx="20" cy="26" rx="2.6" ry="1.8" fill="#0c3a5b"/></svg>
+        <span>Pet Care</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Відкрити меню">
+      <label for="nav-toggle" class="burger"><span></span><span></span><span></span></label>
+
+      <nav class="nav" aria-label="Головне меню">
+        <ul>
+          <li><a href="#home">Головна</a></li>
+          <li><a href="#services">Послуги</a></li>
+          <li><a href="#about">Про нас</a></li>
+          <li><a href="#team">Команда</a></li>
+          <li><a href="#blog">Блог</a></li>
+          <li><a href="#contact">Контакти</a></li>
+        </ul>
+        <a class="btn btn--pink btn--sm" href="#contact">Консультація</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <h1>Рятуємо тварин, змінюємо життя</h1>
+          <p>Ветеринарна допомога, догляд і дресирування в одному місці. Ми піклуємося про кожного вихованця так, ніби він наш власний.</p>
+          <a class="btn btn--pink" href="#services">Наші послуги</a>
+
+          <div class="care-card">
+            <img src="img/avatar-pet.svg" alt="Усміхнена лікарка з вихованцями" width="64" height="64">
+            <p>Турбота, на яку заслуговує ваш улюбленець</p>
+            <button class="care-card__btn" type="button" aria-label="Відкрити">
+              <svg viewBox="0 0 24 24"><rect x="8" y="4" width="8" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="hero__img">
+          <span class="hero__circle" aria-hidden="true"></span>
+          <img src="img/hero-dog.svg" alt="Руда собака" width="600" height="600">
+        </div>
+      </div>
+      <svg class="hero__wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70C240 10 420 20 700 60s560 60 740-10V120H0z" fill="#fff"/></svg>
+    </section>
+
+    <!-- Статистика -->
+    <section class="stats" aria-label="Наші досягнення">
+      <div class="container stats__grid">
+        <div><strong>15+</strong><span>років досвіду</span></div>
+        <div><strong>12 000</strong><span>щасливих пацієнтів</span></div>
+        <div><strong>25</strong><span>лікарів і спеціалістів</span></div>
+        <div><strong>24/7</strong><span>екстрена допомога</span></div>
+      </div>
+    </section>
+
+    <!-- Послуги -->
+    <section class="services" id="services">
+      <div class="container">
+        <h2 class="section-title">Наші послуги з догляду за тваринами</h2>
+        <div class="carousel">
+          <button class="carousel__arrow carousel__arrow--prev" type="button" aria-label="Назад">&#8249;</button>
+          <div class="carousel__track" id="track">
+            <article class="service">
+              <img src="img/service-treatment.svg" alt="Лікування" width="600" height="600">
+              <div class="service__body"><h3>Лікування</h3><p>Діагностика та лікування тварин досвідченими лікарями.</p></div>
+            </article>
+            <article class="service">
+              <img src="img/service-training.svg" alt="Дресирування" width="600" height="600">
+              <div class="service__body"><h3>Дресирування</h3><p>Заняття з кінологом для собак будь-якого віку.</p></div>
+            </article>
+            <article class="service">
+              <img src="img/service-grooming.svg" alt="Грумінг" width="600" height="600">
+              <div class="service__body"><h3>Грумінг</h3><p>Стрижка, купання та догляд за шерстю й кігтями.</p></div>
+            </article>
+            <article class="service">
+              <img src="img/service-vaccination.svg" alt="Вакцинація" width="600" height="600">
+              <div class="service__body"><h3>Вакцинація</h3><p>Планові щеплення та ветеринарні паспорти.</p></div>
+            </article>
+            <article class="service">
+              <img src="img/service-boarding.svg" alt="Готель для тварин" width="600" height="600">
+              <div class="service__body"><h3>Готель для тварин</h3><p>Комфортне перебування, поки вас немає вдома.</p></div>
+            </article>
+            <article class="service">
+              <img src="img/service-care.svg" alt="Консультації" width="600" height="600">
+              <div class="service__body"><h3>Консультації</h3><p>Поради щодо харчування, догляду та поведінки.</p></div>
+            </article>
+          </div>
+          <button class="carousel__arrow carousel__arrow--next" type="button" aria-label="Вперед">&#8250;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Про нас -->
+    <section class="about" id="about">
+      <div class="container about__inner">
+        <div class="about__media">
+          <img src="img/about-puppy.svg" alt="Цуценя" width="600" height="600">
+          <a class="play" href="#about">
+            <span class="play__icon"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+            <span class="play__text">Дивіться відео,<br>щоб дізнатися більше</span>
+          </a>
+        </div>
+        <div class="about__text">
+          <h2>Тварини значать для нас набагато більше</h2>
+          <p>Ми працюємо для того, щоб кожен хвостатий друг ріс здоровим і щасливим, а його господарі почувалися спокійно.</p>
+          <p>Наша клініка оснащена сучасним обладнанням, а команда регулярно проходить навчання. Ми лікуємо, консультуємо, доглядаємо й завжди готові допомогти в складній ситуації.</p>
+          <a class="btn btn--pink" href="#blog">Дізнатися більше</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Екстрена допомога -->
+    <section class="emergency" id="contact">
+      <div class="emergency__card">
+        <span class="emergency__icon"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1z"/></svg></span>
+        <h2>Екстрена допомога? Телефонуйте нам</h2>
+        <p>Пн – Пт (9:00–18:00)<br>Сб – Нд (10:30–19:00)</p>
+        <a class="btn btn--pink btn--sm" href="tel:+380898373678">+38 (089) 837 36 78</a>
+      </div>
+    </section>
+
+    <!-- Команда -->
+    <section class="team" id="team">
+      <div class="container">
+        <h2 class="section-title">Наша команда</h2>
+        <div class="team__grid">
+        <article class="member"><img src="img/team-1.svg" alt="Олена Коваль" width="400" height="400"><h3>Олена Коваль</h3><p>Головний ветеринар</p></article>
+        <article class="member"><img src="img/team-2.svg" alt="Андрій Мельник" width="400" height="400"><h3>Андрій Мельник</h3><p>Хірург</p></article>
+        <article class="member"><img src="img/team-3.svg" alt="Ірина Шевчук" width="400" height="400"><h3>Ірина Шевчук</h3><p>Грумер</p></article>
+        <article class="member"><img src="img/team-4.svg" alt="Максим Бондар" width="400" height="400"><h3>Максим Бондар</h3><p>Кінолог</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Відгук -->
+    <section class="testimonial" aria-labelledby="reviews-title">
+      <h2 id="reviews-title" class="visually-hidden">Відгуки наших клієнтів</h2>
+      <div class="container testimonial__inner">
+        <button class="carousel__arrow carousel__arrow--prev" type="button" aria-label="Попередній відгук">&#8249;</button>
+        <figure>
+          <img class="testimonial__avatar" src="img/avatar-owner.svg" alt="Петро Савченко" width="90" height="90">
+          <blockquote>«Маленька річка Дуден тече повз їхнє місце й забезпечує його всім необхідним. Це справжня райська країна, де смажені шматочки речень самі летять до рота.»</blockquote>
+          <figcaption><strong>Петро Савченко</strong><span>Щасливий власник собаки</span></figcaption>
+        </figure>
+        <button class="carousel__arrow carousel__arrow--next" type="button" aria-label="Наступний відгук">&#8250;</button>
+      </div>
+    </section>
+
+    <!-- Блог -->
+    <section class="blog" id="blog">
+      <div class="container">
+        <h2 class="section-title">Останні новини блогу</h2>
+        <div class="blog__grid">
+        <article class="post"><img src="img/blog-1.svg" alt="Як підготувати собаку до зими" width="600" height="600"><div class="post__body"><time datetime="2026-11-12">12 листопада 2026</time><h3>Як підготувати собаку до зими</h3><a href="#blog">Читати далі →</a></div></article>
+        <article class="post"><img src="img/blog-2.svg" alt="П’ять ознак того, що коту потрібен лікар" width="600" height="600"><div class="post__body"><time datetime="2026-11-03">3 листопада 2026</time><h3>П’ять ознак того, що коту потрібен лікар</h3><a href="#blog">Читати далі →</a></div></article>
+        <article class="post"><img src="img/blog-3.svg" alt="Чому важливі щорічні щеплення" width="600" height="600"><div class="post__body"><time datetime="2026-10-25">25 жовтня 2026</time><h3>Чому важливі щорічні щеплення</h3><a href="#blog">Читати далі →</a></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Заклик до дії -->
+    <section class="cta">
+      <div class="container">
+        <h2>Нам потрібна ваша допомога</h2>
+        <p>Допоможіть нам рятувати безпритульних тварин: кожен внесок дарує комусь шанс на теплий дім і здорове життя.</p>
+        <div class="cta__buttons">
+          <a class="btn btn--outline" href="#about">Дізнатися більше</a>
+          <a class="btn btn--pink" href="#contact">Зробити внесок</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Футер -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <a class="logo logo--light" href="#home"><span>Pet Care</span></a>
+        <p>Ветеринарна клініка, де кожен вихованець отримує увагу й турботу.</p>
+      </div>
+      <div>
+        <h3>Навігація</h3>
+        <ul><li><a href="#home">Головна</a></li><li><a href="#services">Послуги</a></li><li><a href="#about">Про нас</a></li><li><a href="#blog">Блог</a></li></ul>
+      </div>
+      <div>
+        <h3>Контакти</h3>
+        <ul><li>вул. Зелена, 78/А, Київ</li><li>+38 (044) 367 36 74</li><li>info@petcare.example</li></ul>
+      </div>
+      <div>
+        <h3>Графік роботи</h3>
+        <ul><li>Пн – Пт: 9:00–18:00</li><li>Сб – Нд: 10:30–19:00</li><li>Екстрена допомога: 24/7</li></ul>
+      </div>
+    </div>
+    <p class="footer__copy">© 2026 Pet Care. Лабораторна робота №8, варіант 12. Шмігель Макар Олексійович, ІО-44</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
